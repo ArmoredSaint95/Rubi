@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/icono.png" width="128" alt="Rubí icon"></p>
 <h1 align="center">Rubí</h1>
 <p align="center">Video and audio player for Android, made for Huawei phones. Your videos and YouTube's website, without Google services (GMS).</p>
+<p align="center"><a href="https://github.com/ArmoredSaint95/Rubi/releases/download/v5.0/Rubi.apk"><img src="docs/descargar.svg" width="360" alt="Download APK · Descargar la APK"></a></p>
 <p align="center"><a href="#english"><b>English</b></a> · <a href="#español"><b>Español</b></a></p>
 
 ## English
@@ -50,7 +51,7 @@ It is designed for them and tested on a Huawei Pura 80 Ultra with EMUI 15. Harmo
 
 ### Install
 
-Download `Rubi.apk` from **Releases**, open it on your phone and allow installing apps from that source. Requires Android 6 or later.
+Download [`Rubi.apk`](https://github.com/ArmoredSaint95/Rubi/releases/download/v5.0/Rubi.apk), open it on your phone and allow installing apps from that source. Requires Android 6 or later.
 
 ### Build
 
@@ -127,7 +128,7 @@ Está pensada para ellos y se prueba en un Huawei Pura 80 Ultra con EMUI 15. Har
 
 ### Instalar
 
-Descarga `Rubi.apk` desde **Releases**, ábrela en el móvil y permite instalar apps de ese origen. Requiere Android 6 o posterior.
+Descarga [`Rubi.apk`](https://github.com/ArmoredSaint95/Rubi/releases/download/v5.0/Rubi.apk), ábrela en el móvil y permite instalar apps de ese origen. Requiere Android 6 o posterior.
 
 ### Compilar
 
