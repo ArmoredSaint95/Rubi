@@ -1,7 +1,7 @@
+<p align="center"><a href="https://github.com/ArmoredSaint95/Rubi/releases/download/v5.0/Rubi.apk"><img src="docs/descargar.svg" width="360" alt="Download APK · Descargar la APK"></a></p>
 <p align="center"><img src="docs/icono.png" width="128" alt="Rubí icon"></p>
 <h1 align="center">Rubí</h1>
 <p align="center">Video and audio player for Android, made for Huawei phones. Your videos and YouTube's website, without Google services (GMS).</p>
-<p align="center"><a href="https://github.com/ArmoredSaint95/Rubi/releases/download/v5.0/Rubi.apk"><img src="docs/descargar.svg" width="360" alt="Download APK · Descargar la APK"></a></p>
 <p align="center"><a href="#english"><b>English</b></a> · <a href="#español"><b>Español</b></a></p>
 
 ## English
