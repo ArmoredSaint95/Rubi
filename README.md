@@ -2,6 +2,7 @@
 <p align="center"><img src="docs/icono.png" width="128" alt="Rubí icon"></p>
 <h1 align="center">Rubí</h1>
 <p align="center">Video and audio player for Android, made for Huawei phones. Your videos and YouTube's website, without Google services (GMS).</p>
+<p align="center">☕ <b>Like my work? <a href="https://paypal.me/armadurasanta">Buy me a coffee</a></b> · ¿Te gusta mi trabajo? <a href="https://paypal.me/armadurasanta">Invítame a un café</a></p>
 <p align="center"><a href="#english"><b>English</b></a> · <a href="#español"><b>Español</b></a></p>
 
 ## English
@@ -72,7 +73,7 @@ The texts are in `app/src/main/assets/idiomas`. Every file has the same sentence
 
 - Ideas and bugs: **la.santa.armadura@gmail.com** or the Issues tab
 - Instagram: [@la.santa.armadura](https://www.instagram.com/la.santa.armadura/) and [@luisgonzalezbarbosa](https://www.instagram.com/luisgonzalezbarbosa/)
-- ☕ [Buy me a coffee](https://paypal.me/armadurasanta)
+- ☕ Like my work? [Buy me a coffee](https://paypal.me/armadurasanta)
 
 Independent app, not affiliated with YouTube, Google or Huawei. Their names are trademarks of their owners.
 [Privacy](PRIVACY.md) · [Changes](CHANGELOG.md)
@@ -149,7 +150,7 @@ Los textos están en `app/src/main/assets/idiomas`. Cada archivo lleva la misma 
 
 - Ideas y fallos: **la.santa.armadura@gmail.com** o la pestaña Issues
 - Instagram: [@la.santa.armadura](https://www.instagram.com/la.santa.armadura/) y [@luisgonzalezbarbosa](https://www.instagram.com/luisgonzalezbarbosa/)
-- ☕ [Invítame a un café](https://paypal.me/armadurasanta)
+- ☕ ¿Te gusta mi trabajo? [Invítame a un café](https://paypal.me/armadurasanta)
 
 App independiente, sin relación con YouTube, Google ni Huawei. Sus nombres son marcas de sus dueños.
 [Privacidad](PRIVACY.md) · [Cambios](CHANGELOG.md)
