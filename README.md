@@ -3,6 +3,7 @@
 <h1 align="center">Rubí</h1>
 <p align="center">Video and audio player for Android, made for Huawei phones. Your videos and YouTube's website, without Google services (GMS).</p>
 <p align="center">☕ <b>Like my work? <a href="https://paypal.me/armadurasanta">Buy me a coffee</a></b> · ¿Te gusta mi trabajo? <a href="https://paypal.me/armadurasanta">Invítame a un café</a></p>
+<p align="center"><a href="https://armoredsaint95.github.io/Rubi/"><b>Website</b></a> · <a href="https://armoredsaint95.github.io/Rubi/es/"><b>Web en español</b></a></p>
 <p align="center"><a href="#english"><b>English</b></a> · <a href="#español"><b>Español</b></a></p>
 
 ## English
