@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Rubí</string>
+    <color name="ink">#FFF1F2F4</color>
+    <color name="red">#FFC4161C</color>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/red</item>
+        <item name="android:colorPrimary">@color/ink</item>
+        <item name="android:colorPrimaryDark">@color/ink</item>
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,168 @@
+Dieser Link ist nicht von YouTube
+Dateien
+Hinzufügen
+Credits
+Idee und Leitung
+Projekt unterstützen
+Die App ist kostenlos. Wenn sie dir gefällt, kannst du über PayPal spenden, was du möchtest.
+Folge mir auf Instagram
+Tippe auf die Zelle und sie teilt sich in meine zwei Konten.
+Versionen und Verbesserungen
+Schreib mir deine Ideen oder gefundene Fehler.
+Danke für deine Unterstützung. Du bist großartig!
+Was diese App macht
+Sprache
+YouTube-Qualität
+120 Hz und HDR testen (beta)
+Untere Leiste entfernen
+Unabhängige App, ohne Verbindung zu YouTube, Google oder Huawei.
+Spendier mir einen Kaffee
+E-Mail kopiert
+Kein Browser gefunden. Gehe zu paypal.me/armadurasanta
+Bevor du die Leiste entfernst
+Möchtest du spenden, um die App zu unterstützen? Es ist freiwillig: Du kannst die Leiste auch so entfernen.
+Ohne Spende weiter
+Spenden
+Leiste für immer entfernen?
+Das ist endgültig. Die App zeigt dann nur noch YouTube, und du kommst nicht mehr zu Dateien oder Credits. Videos kannst du weiterhin im Dateimanager mit „Öffnen mit“ öffnen.\n\nZurück bekommst du sie nur, wenn du die App-Daten löschst oder die App neu installierst.
+Nein
+Ja
+Hast du gespendet?
+Diesmal nicht
+Vielen, vielen Dank!
+Deine Unterstützung hilft der App zu wachsen.
+Schließen
+Abspielen
+Für Huawei optimierte Version
+Was sie macht
+Spielt Videos und Audio von deinem Handy ab, und der Ton läuft bei gesperrtem Bildschirm weiter. Zeigt bis zu 8K, wenn das Video es hat und dein Handy es schafft. HDR und 120 Hz sind noch Beta: Du kannst sie in den Credits testen.
+Was sie nicht macht
+Der YouTube-Tab öffnet nur die offizielle Website: Er stoppt beim Sperren des Bildschirms, entfernt keine Werbung, lädt keine Videos herunter, und YouTube bestimmt die Qualität.
+Deine Daten
+Die App verlangt kein Konto, hat keine eigene Werbung und speichert deine Liste auf dem Handy. Was du im YouTube-Tab machst, sieht YouTube, wie im Browser.
+Sie braucht keine Google-Dienste. Wenn der Ton beim Sperren abbricht, stelle Rubí auf manuelle Verwaltung und erlaube die Ausführung im Hintergrund.
+Akku-Einstellungen öffnen
+Die App ist kostenlos. Wenn sie dir gefällt, kannst du über PayPal spenden. Es ist freiwillig und schaltet nichts frei.
+Los geht's
+Symbol und Namen ändern
+Name
+Größe des Fotos
+Dein Foto
+Foto aus der Galerie wählen
+Tippe auf +, um ein eigenes Foto zu nutzen. Es bleibt hier gespeichert, damit du es wieder wählen kannst.
+Symbol und Name
+Abbrechen
+Verwenden
+Füge Videos oder Audio von deinem Handy hinzu.
+Zum Entfernen gedrückt halten.
+Aus der Liste entfernen? Die Datei wird nicht vom Handy gelöscht.
+Entfernen
+In YouTube öffnen
+Der Tablet-Modus ist an. Um zurückzukehren, musst du die App-Daten löschen: Einstellungen öffnen, Speicher, Daten löschen. Dabei werden auch deine Dateiliste, das Symbol und der Name gelöscht.
+Einstellungen öffnen
+Öffne Einstellungen, Apps, Rubí
+Normal
+Tablet-Modus, mit 4K und 8K
+Auf Handys nicht empfohlen
+Der Tablet-Modus ist für große Bildschirme gedacht. Auf einem Handy kann er schlecht aussehen: sehr kleine Schrift und schwer zu treffende Tasten.\n\nDas ist endgültig. Zurück geht es nur, wenn du Cache und Daten der App löschst, samt Dateiliste, Symbol und Name.\n\nEinschalten?
+Wähle 4K oder 8K im Zahnrad des Videos unter Qualität
+Öffne zuerst das Video, das du sehen willst
+Link kopiert: Füge ihn in die Suche der YouTube-App ein
+Zurück
+Stoppen und schließen
+Position
+Vorheriges
+10 Sekunden zurück
+Pause
+30 Sekunden vor
+Nächstes
+Vollbild
+Vollbild beenden
+Wähle in Einstellungen, Anzeige & Helligkeit, Bildwiederholrate die Option Hoch.
+Der Energiesparmodus ist an und begrenzt den Bildschirm. Schalte ihn aus.
+Dein Handy bietet dieser App nur {0} Hz.
+Dein Handy begrenzt ihn auf {0} Hz.
+{0} Hz erzwingen
+Simuliertes HDR
+Maximale Helligkeit bei HDR
+Art der HDR-Ausgabe
+Automatisch
+Direkt, wie im Video
+In HDR10 umgewandelt
+Bildqualität
+Bildschirm testen
+Bildschirmtest
+Echte Hertz werden gemessen…
+Anzeige-Einstellungen öffnen
+Öffne Einstellungen, Anzeige & Helligkeit
+Stelle die Helligkeit auf die Hälfte. Markiere die Streifen, in denen das rechte Quadrat deutlich heller ist als das linke. Wenn beide gleich aussehen, markiere ihn nicht.
+Streifen 3 funktioniert auf diesem Handy nicht
+1. HDR10, wie bei Filmen
+2. HLG, wie dein Handy aufnimmt
+3. HLG, von der App umgewandelt
+Speichern
+Gespeichert: keiner ist heller
+Gespeichert: Die App nutzt die beste Variante
+Technischen Bericht kopieren
+Bericht kopiert
+Echte Hertz, gerade gemessen. Der Bildschirm läuft am Maximum.
+Kein Video geöffnet.
+Video
+Format
+Farbe
+normal, als simuliertes HDR
+normal, ohne HDR
+{0}, für deinen Bildschirm in HDR10 umgewandelt
+{0}, direkt auf deinen Bildschirm
+{0}. Dein Bildschirm kann es nicht: normale Farben
+Bildschirm
+{0} Hz gemessen, maximal {1}
+{0} Hz, maximal {1}
+Flüssigkeit
+{0} Bilder pro Sekunde
+Verlorene Bilder
+{0} von {1}
+Tippe für die Steuerung; zwei Finger spreizen zum Vergrößern
+Ganzes Video
+Bis in die Ecken
+Geschwindigkeit
+Kein Timer
+10 Minuten
+20 Minuten
+30 Minuten
+45 Minuten
+1 Stunde
+1 Std. 30 Min.
+Nach diesem Titel
+Ausschalten in…
+Wird geladen…
+Live
+Du kannst den Bildschirm sperren: Der Ton läuft weiter
+Aus in {0}
+Timer
+Heller Rubin
+Nachtrubin
+Welle
+Audio
+Datei
+Abspielen nicht möglich (Format nicht unterstützt oder Datei verschoben)
+Dieser Inhalt lässt sich nicht öffnen
+Wiedergabe
+Dein Handy schafft dieses Video nicht ({0}, {1})
+Dein Handy spielt 8K mit {0} fps und 4K mit {1} fps ab.
+Dein Handy spielt 4K mit {0} fps ab, aber kein 8K.
+Dein Handy meldet keine Unterstützung für 4K oder 8K.
+Bildschirm mit {0} Hz, ohne HDR.
+Bildschirm mit {0} Hz und {1}.
+Wähle dein Foto
+Keine App zum Auswählen von Fotos
+Dieses Bild lässt sich nicht öffnen
+Speichern nicht möglich
+Fertig
+Hinzufügen nicht möglich
+Schau auf deinen Startbildschirm
+Dein Symbol hat jetzt das neue Bild und den neuen Namen.\n\nWenn es sich nicht ändert, entferne es vom Startbildschirm und füge es hier neu hinzu.
+Wenn dein Handy fragt, erlaube das Hinzufügen des Symbols.\n\nNicht zu sehen? Auf manchen Handys, etwa von Huawei, musst du zuerst das Erstellen von Verknüpfungen erlauben: App-Einstellungen, Berechtigungen. Setze das Symbol danach neu.
+In der App ist die Änderung schon zu sehen. Für den Startbildschirm musst du auf manchen Handys, etwa von Huawei, zuerst das Erstellen von Verknüpfungen erlauben: App-Einstellungen, Berechtigungen. Setze das Symbol danach neu.
+Fertig
+Keine Dateiauswahl vorhanden

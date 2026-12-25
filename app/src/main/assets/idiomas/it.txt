@@ -1,0 +1,168 @@
+Questo link non è di YouTube
+File
+Aggiungi
+Crediti
+Idea e direzione
+Sostieni il progetto
+È gratis. Se ti piace, puoi donare quanto vuoi con PayPal.
+Seguimi su Instagram
+Tocca la cellula e si divide nei miei due account.
+Versioni e miglioramenti
+Scrivimi le tue idee o gli errori che trovi.
+Grazie per il tuo sostegno. Sei incredibile!
+Cosa fa questa app
+Lingua
+Qualità di YouTube
+Prova 120 Hz e HDR (beta)
+Togli la barra in basso
+App indipendente, senza legami con YouTube, Google o Huawei.
+Offrimi un caffè
+Email copiata
+Nessun browser. Vai su paypal.me/armadurasanta
+Prima di togliere la barra
+Vuoi donare per sostenere l'app? È volontario: puoi togliere la barra comunque.
+Continua senza donare
+Dona
+Togliere la barra per sempre?
+È definitivo. L'app mostrerà solo YouTube e non potrai tornare a File né a Crediti. Potrai ancora aprire video dal tuo gestore di file con «Apri con».\n\nL'unico modo per riaverla è cancellare i dati dell'app o reinstallarla.
+No
+Sì
+Hai fatto una donazione?
+Non questa volta
+Grazie mille!
+Il tuo sostegno aiuta l'app a crescere.
+Chiudi
+Riproduci
+Versione ottimizzata per Huawei
+Cosa fa
+Riproduce i video e gli audio del tuo telefono, e il suono continua con lo schermo bloccato. Mostra fino all'8K quando il video lo ha e il telefono può. HDR e 120 Hz sono in beta: puoi provarli in Crediti.
+Cosa non fa
+La scheda YouTube apre solo il sito ufficiale: si ferma quando blocchi lo schermo, non toglie la pubblicità, non scarica video e la qualità la decide YouTube.
+I tuoi dati
+L'app non chiede un account, non ha pubblicità propria e salva la tua lista sul telefono. Quello che fai nella scheda YouTube lo vede YouTube, come nel browser.
+Non ha bisogno dei servizi Google. Se l'audio si interrompe al blocco, metti Rubí in gestione manuale e consenti l'esecuzione in background.
+Apri impostazioni batteria
+È gratis. Se ti piace, puoi donare con PayPal. È volontario e non sblocca nulla.
+Inizia
+Cambia icona e nome
+Nome
+Dimensione della foto
+La tua foto
+Scegli una foto dalla galleria
+Tocca + per usare una tua foto. Resta salvata qui per poterla scegliere di nuovo.
+Icona e nome
+Annulla
+Usa
+Aggiungi video o audio dal tuo telefono.
+Tieni premuto per togliere.
+Togliere dalla lista? Il file non viene eliminato dal telefono.
+Togli
+Apri in YouTube
+La modalità tablet è attiva. Per tornare a quella normale devi cancellare i dati dell'app: Apri impostazioni, Memoria, Cancella dati. Si cancellano anche la lista dei file, l'icona e il nome.
+Apri impostazioni
+Apri Impostazioni, App, Rubí
+Normale
+Modalità tablet, con 4K e 8K
+Sconsigliato sui telefoni
+La modalità tablet è pensata per schermi grandi. Su un telefono può vedersi male: testo molto piccolo e pulsanti difficili da toccare.\n\nÈ definitivo. L'unico modo per tornare indietro è cancellare la cache e i dati dell'app, compresi la lista dei file, l'icona e il nome.\n\nAttivarla?
+Scegli 4K o 8K nell'ingranaggio del video, in Qualità
+Apri prima il video che vuoi vedere
+Link copiato: incollalo nella ricerca dell'app YouTube
+Indietro
+Ferma e chiudi
+Posizione
+Precedente
+Indietro di 10 secondi
+Pausa
+Avanti di 30 secondi
+Successivo
+Schermo intero
+Esci da schermo intero
+In Impostazioni, Schermo e luminosità, Frequenza di aggiornamento, scegli Alta.
+Il risparmio energetico è attivo e limita lo schermo. Disattivalo.
+Il tuo telefono offre solo {0} Hz a questa app.
+Il tuo telefono lo limita a {0} Hz.
+Forza {0} Hz
+HDR simulato
+Luminosità massima con HDR
+Metodo di uscita HDR
+Automatico
+Diretto, come nel video
+Convertito in HDR10
+Qualità dell'immagine
+Prova schermo
+Prova dello schermo
+Misuro gli hertz reali…
+Apri impostazioni schermo
+Apri Impostazioni, Schermo e luminosità
+Metti la luminosità del telefono a metà. Spunta le strisce in cui il quadrato di destra è chiaramente più luminoso di quello di sinistra. Se sono uguali, non spuntarla.
+La striscia 3 non funziona su questo telefono
+1. HDR10, quello dei film
+2. HLG, quello che registra il telefono
+3. HLG convertito dall'app
+Salva
+Salvato: nessuna è più luminosa
+Salvato: l'app userà quella che si vede meglio
+Copia rapporto tecnico
+Rapporto copiato
+Hertz reali, misurati adesso. Lo schermo è al massimo.
+Nessun video aperto.
+Video
+Formato
+Colore
+normale, mostrato come HDR simulato
+normale, senza HDR
+{0}, convertito in HDR10 per il tuo schermo
+{0}, diretto al tuo schermo
+{0}. Il tuo schermo non lo supporta: colori normali
+Schermo
+{0} Hz misurati, {1} al massimo
+{0} Hz, {1} al massimo
+Fluidità
+{0} immagini al secondo
+Immagini perse
+{0} di {1}
+Tocca per vedere i controlli; allarga due dita per ingrandire
+Video intero
+Fino agli angoli
+Velocità
+Nessun timer
+10 minuti
+20 minuti
+30 minuti
+45 minuti
+1 ora
+1 h 30 min
+Alla fine di questo
+Spegni tra…
+Caricamento…
+In diretta
+Puoi bloccare lo schermo: continuerà a suonare
+Si spegne tra {0}
+Timer
+Rubino chiaro
+Rubino notte
+Onda
+Audio
+File
+Impossibile riprodurre (formato non supportato o file spostato)
+Impossibile aprire questo contenuto
+Riproduzione
+Il tuo telefono non riesce con questo video ({0}, {1})
+Il tuo telefono riproduce 8K a {0} fps e 4K a {1} fps.
+Il tuo telefono riproduce 4K a {0} fps, ma non 8K.
+Il tuo telefono non indica supporto per 4K né 8K.
+Schermo a {0} Hz, senza HDR.
+Schermo a {0} Hz con {1}.
+Scegli la tua foto
+Nessuna app per scegliere foto
+Impossibile aprire questa immagine
+Impossibile salvare
+Fatto
+Impossibile aggiungere
+Guarda la schermata Home
+La tua icona ha già la nuova immagine e il nuovo nome.\n\nSe non cambia, toglila dalla schermata Home e rimettila da qui.
+Se il telefono lo chiede, accetta di aggiungere l'icona.\n\nNon appare? Su alcuni telefoni, come gli Huawei, devi prima consentire la creazione di collegamenti: Impostazioni dell'app, Autorizzazioni. Poi rimetti l'icona.
+La modifica si vede già dentro l'app. Per averla nella schermata Home, su alcuni telefoni, come gli Huawei, devi prima consentire la creazione di collegamenti: Impostazioni dell'app, Autorizzazioni. Poi rimetti l'icona.
+Fatto
+Nessun selettore di file

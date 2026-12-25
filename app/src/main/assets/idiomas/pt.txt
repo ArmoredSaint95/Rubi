@@ -1,0 +1,168 @@
+Esse link não é do YouTube
+Arquivos
+Adicionar
+Créditos
+Ideia e direção
+Apoie o projeto
+É grátis. Se você gostar, pode doar o valor que quiser pelo PayPal.
+Siga-me no Instagram
+Toque na célula e ela se divide nas minhas duas contas.
+Versões e melhorias
+Escreva-me suas ideias ou os erros que encontrar.
+Obrigado pelo apoio. Você é incrível!
+O que este app faz
+Idioma
+Qualidade do YouTube
+Testar 120 Hz e HDR (beta)
+Remover a barra de baixo
+App independente, sem relação com YouTube, Google nem Huawei.
+Me pague um café
+E-mail copiado
+Nenhum navegador. Acesse paypal.me/armadurasanta
+Antes de remover a barra
+Quer doar para apoiar o app? É voluntário: você pode remover a barra mesmo assim.
+Continuar sem doar
+Doar
+Remover a barra para sempre?
+É definitivo. O app ficará só com o YouTube e você não poderá voltar a Arquivos nem a Créditos. Ainda poderá abrir vídeos pelo gerenciador de arquivos com «Abrir com».\n\nA única forma de recuperá-la é apagar os dados do app ou reinstalá-lo.
+Não
+Sim
+Você fez uma doação?
+Desta vez não
+Muitíssimo obrigado!
+Seu apoio ajuda o app a continuar crescendo.
+Fechar
+Reproduzir
+Versão otimizada para Huawei
+O que faz
+Reproduz os vídeos e áudios do seu celular, e o som continua com a tela bloqueada. Mostra até 8K quando o vídeo tem e o celular consegue. HDR e 120 Hz estão em beta: você pode testá-los em Créditos.
+O que não faz
+A aba YouTube só abre o site oficial: para ao bloquear a tela, não remove anúncios, não baixa vídeos e a qualidade é decidida pelo YouTube.
+Seus dados
+O app não pede conta, não tem anúncios próprios e guarda sua lista no celular. O que você faz na aba YouTube é visto pelo YouTube, como no navegador.
+Não precisa dos serviços do Google. Se o som parar ao bloquear, coloque o Rubí em gerenciamento manual e permita a execução em segundo plano.
+Abrir ajustes de bateria
+É grátis. Se você gostar, pode doar pelo PayPal. É voluntário e não desbloqueia nada.
+Começar
+Mudar ícone e nome
+Nome
+Tamanho da foto
+Sua foto
+Escolher uma foto da galeria
+Toque em + para usar uma foto sua. Ela fica salva aqui para escolher de novo.
+Ícone e nome
+Cancelar
+Usar
+Adicione vídeos ou áudios do seu celular.
+Mantenha pressionado para remover.
+Remover da lista? O arquivo não é apagado do celular.
+Remover
+Abrir no YouTube
+O modo tablet está ativado. Para voltar ao normal é preciso apagar os dados do app: Abrir ajustes, Armazenamento, Limpar dados. Sua lista de arquivos, o ícone e o nome também são apagados.
+Abrir ajustes
+Abra Configurações, Aplicativos, Rubí
+Normal
+Modo tablet, com 4K e 8K
+Não recomendado em celulares
+O modo tablet foi pensado para telas grandes. No celular pode ficar ruim: letra muito pequena e botões difíceis de tocar.\n\nÉ definitivo. A única forma de voltar é apagar o cache e os dados do app, junto com sua lista de arquivos, o ícone e o nome.\n\nAtivar?
+Escolha 4K ou 8K na engrenagem do vídeo, em Qualidade
+Abra antes o vídeo que quer ver
+Link copiado: cole na busca do app do YouTube
+Voltar
+Parar e fechar
+Posição
+Anterior
+Voltar 10 segundos
+Pausa
+Avançar 30 segundos
+Próximo
+Tela cheia
+Sair da tela cheia
+Em Configurações, Tela e brilho, Taxa de atualização da tela, escolha Alta.
+A economia de energia está ativada e limita a tela. Desative-a.
+Seu celular só oferece {0} Hz a este app.
+Seu celular está limitando a {0} Hz.
+Forçar {0} Hz
+HDR simulado
+Brilho máximo com HDR
+Forma de saída do HDR
+Automática
+Direta, como vem no vídeo
+Convertida para HDR10
+Qualidade de imagem
+Testar tela
+Teste de tela
+Medindo os hertz reais…
+Abrir ajustes de tela
+Abra Configurações, Tela e brilho
+Coloque o brilho do celular na metade. Marque as faixas em que o quadrado da direita brilha claramente mais que o da esquerda. Se os dois parecerem iguais, não marque.
+A faixa 3 não funciona neste celular
+1. HDR10, o dos filmes
+2. HLG, o que seu celular grava
+3. HLG convertido pelo app
+Salvar
+Salvo: nenhuma brilha mais
+Salvo: o app usará a que ficar melhor
+Copiar relatório técnico
+Relatório copiado
+Hertz reais, medidos agora. A tela está no máximo.
+Nenhum vídeo aberto.
+Vídeo
+Formato
+Cor
+normal, exibida como HDR simulado
+normal, sem HDR
+{0}, convertido para HDR10 para sua tela
+{0}, direto para sua tela
+{0}. Sua tela não suporta: cores normais
+Tela
+{0} Hz medidos, {1} no máximo
+{0} Hz, {1} no máximo
+Fluidez
+{0} imagens por segundo
+Imagens perdidas
+{0} de {1}
+Toque para ver os controles; afaste dois dedos para ampliar
+Vídeo inteiro
+Até os cantos
+Velocidade
+Sem temporizador
+10 minutos
+20 minutos
+30 minutos
+45 minutos
+1 hora
+1 h 30 min
+Ao terminar este
+Desligar em…
+Carregando…
+Ao vivo
+Pode bloquear a tela: continuará tocando
+Desliga em {0}
+Temporizador
+Rubi claro
+Rubi noite
+Onda
+Áudio
+Arquivo
+Não é possível reproduzir (formato incompatível ou arquivo movido)
+Não é possível abrir este conteúdo
+Reprodução
+Seu celular não consegue com este vídeo ({0}, {1})
+Seu celular reproduz 8K a {0} fps e 4K a {1} fps.
+Seu celular reproduz 4K a {0} fps, mas não 8K.
+Seu celular não indica suporte a 4K nem 8K.
+Tela de {0} Hz, sem HDR.
+Tela de {0} Hz com {1}.
+Escolha sua foto
+Não há app para escolher fotos
+Não é possível abrir essa imagem
+Não foi possível salvar
+Pronto
+Não foi possível adicionar
+Veja sua tela inicial
+Seu ícone já tem a imagem e o nome novos.\n\nSe não mudar, remova-o da tela inicial e coloque-o de novo por aqui.
+Se o celular perguntar, aceite adicionar o ícone.\n\nNão aparece? Em alguns celulares, como os Huawei, é preciso antes permitir a criação de atalhos: Ajustes do app, Permissões. Depois, coloque o ícone de novo.
+A mudança já aparece dentro do app. Para tê-la na tela inicial, em alguns celulares, como os Huawei, é preciso antes permitir a criação de atalhos: Ajustes do app, Permissões. Depois, coloque o ícone de novo.
+Pronto
+Não há seletor de arquivos

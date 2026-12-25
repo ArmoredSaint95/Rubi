@@ -1,0 +1,168 @@
+Ce lien ne vient pas de YouTube
+Fichiers
+Ajouter
+Crédits
+Idée et direction
+Soutenir le projet
+C'est gratuit. Si elle te plaît, tu peux donner ce que tu veux avec PayPal.
+Suis-moi sur Instagram
+Touche la cellule et elle se divise en mes deux comptes.
+Versions et améliorations
+Écris-moi tes idées ou les bugs que tu trouves.
+Merci pour ton soutien. Tu es incroyable !
+Ce que fait l'app
+Langue
+Qualité de YouTube
+Tester 120 Hz et HDR (beta)
+Retirer la barre du bas
+App indépendante, sans lien avec YouTube, Google ni Huawei.
+Offre-moi un café
+E-mail copié
+Aucun navigateur. Va sur paypal.me/armadurasanta
+Avant de retirer la barre
+Veux-tu faire un don pour soutenir l'app ? C'est facultatif : tu peux retirer la barre dans tous les cas.
+Continuer sans don
+Faire un don
+Retirer la barre pour toujours ?
+C'est définitif. L'app n'affichera plus que YouTube et tu ne pourras plus revenir à Fichiers ni à Crédits. Tu pourras toujours ouvrir des vidéos depuis ton gestionnaire de fichiers avec « Ouvrir avec ».\n\nLe seul moyen de la récupérer est d'effacer les données de l'app ou de la réinstaller.
+Non
+Oui
+As-tu fait un don ?
+Pas cette fois
+Merci infiniment !
+Ton soutien aide l'app à continuer de grandir.
+Fermer
+Lire
+Version optimisée pour Huawei
+Ce qu'elle fait
+Lit les vidéos et les sons de ton téléphone, et le son continue avec l'écran verrouillé. Affiche jusqu'à la 8K quand la vidéo l'a et que ton téléphone le permet. Le HDR et les 120 Hz sont en bêta : tu peux les tester dans Crédits.
+Ce qu'elle ne fait pas
+L'onglet YouTube ouvre seulement son site officiel : il s'arrête au verrouillage de l'écran, n'enlève pas les pubs, ne télécharge pas de vidéos, et c'est YouTube qui décide de la qualité.
+Tes données
+L'app ne demande pas de compte, n'a pas de pubs à elle et garde ta liste sur le téléphone. YouTube voit ce que tu fais dans l'onglet YouTube, comme dans un navigateur.
+Elle n'a pas besoin des services Google. Si le son se coupe au verrouillage, mets Rubí en gestion manuelle et autorise-la à fonctionner en arrière-plan.
+Ouvrir les réglages de batterie
+C'est gratuit. Si elle te plaît, tu peux faire un don avec PayPal. C'est facultatif et ça ne débloque rien.
+Commencer
+Changer l'icône et le nom
+Nom
+Taille de la photo
+Ta photo
+Choisir une photo de la galerie
+Touche + pour utiliser ta photo. Elle reste enregistrée ici pour la choisir à nouveau.
+Icône et nom
+Annuler
+Utiliser
+Ajoute des vidéos ou des sons de ton téléphone.
+Appuie longuement pour retirer.
+Retirer de la liste ? Le fichier n'est pas supprimé du téléphone.
+Retirer
+Ouvrir dans YouTube
+Le mode tablette est activé. Pour revenir au mode normal, il faut effacer les données de l'app : Ouvrir les réglages, Stockage, Effacer les données. Ta liste de fichiers, l'icône et le nom seront aussi effacés.
+Ouvrir les réglages
+Ouvre Paramètres, Applications, Rubí
+Normal
+Mode tablette, avec 4K et 8K
+Déconseillé sur téléphone
+Le mode tablette est conçu pour les grands écrans. Sur un téléphone, il peut mal s'afficher : texte très petit et boutons difficiles à toucher.\n\nC'est définitif. Le seul moyen de revenir en arrière est d'effacer le cache et les données de l'app, avec ta liste de fichiers, l'icône et le nom.\n\nL'activer ?
+Choisis 4K ou 8K dans la roue de la vidéo, sous Qualité
+Ouvre d'abord la vidéo que tu veux voir
+Lien copié : colle-le dans la recherche de l'app YouTube
+Retour
+Arrêter et fermer
+Position
+Précédent
+Reculer de 10 secondes
+Pause
+Avancer de 30 secondes
+Suivant
+Plein écran
+Quitter le plein écran
+Dans Paramètres, Affichage et luminosité, Fréquence d'actualisation, choisis Élevée.
+L'économie d'énergie est activée et limite l'écran. Désactive-la.
+Ton téléphone n'offre que {0} Hz à cette app.
+Ton téléphone le limite à {0} Hz.
+Forcer {0} Hz
+HDR simulé
+Luminosité maximale en HDR
+Méthode de sortie HDR
+Automatique
+Directe, comme dans la vidéo
+Convertie en HDR10
+Qualité d'image
+Tester l'écran
+Test de l'écran
+Mesure de la fréquence réelle…
+Ouvrir les réglages d'affichage
+Ouvre Paramètres, Affichage et luminosité
+Règle la luminosité du téléphone à moitié. Coche les bandes où le carré de droite brille nettement plus que celui de gauche. Si les deux sont pareils, ne la coche pas.
+La bande 3 ne marche pas sur ce téléphone
+1. HDR10, celui des films
+2. HLG, celui que filme ton téléphone
+3. HLG converti par l'app
+Enregistrer
+Enregistré : aucune ne brille plus
+Enregistré : l'app utilisera la meilleure
+Copier le rapport technique
+Rapport copié
+Fréquence réelle, mesurée à l'instant. L'écran est au maximum.
+Aucune vidéo ouverte.
+Vidéo
+Format
+Couleur
+normale, affichée en HDR simulé
+normale, sans HDR
+{0}, converti en HDR10 pour ton écran
+{0}, direct vers ton écran
+{0}. Ton écran ne le gère pas : couleurs normales
+Écran
+{0} Hz mesurés, {1} au maximum
+{0} Hz, {1} au maximum
+Fluidité
+{0} images par seconde
+Images perdues
+{0} sur {1}
+Touche pour voir les commandes ; écarte deux doigts pour agrandir
+Vidéo entière
+Jusqu'aux bords
+Vitesse
+Sans minuteur
+10 minutes
+20 minutes
+30 minutes
+45 minutes
+1 heure
+1 h 30 min
+À la fin de celui-ci
+Éteindre dans…
+Chargement…
+En direct
+Tu peux verrouiller l'écran : le son continue
+Arrêt dans {0}
+Minuteur
+Rubis clair
+Rubis nuit
+Onde
+Audio
+Fichier
+Lecture impossible (format non pris en charge ou fichier déplacé)
+Impossible d'ouvrir ce contenu
+Lecture
+Ton téléphone ne peut pas lire cette vidéo ({0}, {1})
+Ton téléphone lit la 8K à {0} i/s et la 4K à {1} i/s.
+Ton téléphone lit la 4K à {0} i/s, mais pas la 8K.
+Ton téléphone n'indique pas de prise en charge 4K ni 8K.
+Écran de {0} Hz, sans HDR.
+Écran de {0} Hz avec {1}.
+Choisis ta photo
+Aucune app pour choisir des photos
+Impossible d'ouvrir cette image
+Enregistrement impossible
+C'est fait
+Ajout impossible
+Regarde ton écran d'accueil
+Ton icône a maintenant la nouvelle image et le nouveau nom.\n\nSi elle ne change pas, retire-la de l'écran d'accueil et remets-la depuis ici.
+Si le téléphone le demande, accepte d'ajouter l'icône.\n\nTu ne la vois pas ? Sur certains téléphones, comme les Huawei, il faut d'abord autoriser la création de raccourcis : Réglages de l'app, Autorisations. Ensuite, remets l'icône.
+Le changement est déjà visible dans l'app. Pour l'avoir sur l'écran d'accueil, sur certains téléphones, comme les Huawei, il faut d'abord autoriser la création de raccourcis : Réglages de l'app, Autorisations. Ensuite, remets l'icône.
+OK
+Aucun sélecteur de fichiers

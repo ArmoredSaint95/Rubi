@@ -1,0 +1,168 @@
+That link isn't from YouTube
+Files
+Add
+Credits
+Concept and direction
+Support the project
+It's free. If you like it, you can donate any amount with PayPal.
+Follow me on Instagram
+Tap the cell and it splits into my two accounts.
+Versions and improvements
+Send me your ideas or any bugs you find.
+Thank you for your support. You're amazing!
+What this app does
+Language
+YouTube quality
+Test 120 Hz and HDR (beta)
+Remove the bottom bar
+Independent app, not affiliated with YouTube, Google or Huawei.
+Buy me a coffee
+Email copied
+No browser found. Go to paypal.me/armadurasanta
+Before removing the bar
+Would you like to donate to support the app? It's voluntary: you can remove the bar either way.
+Continue without donating
+Donate
+Remove the bar forever?
+This is permanent. The app will only show YouTube and you won't be able to return to Files or Credits. You can still open videos from your file manager with "Open with".\n\nThe only way to get it back is to clear the app's data or reinstall it.
+No
+Yes
+Did you make a donation?
+Not this time
+Thank you so much!
+Your support helps the app keep growing.
+Close
+Play
+Optimized for Huawei
+What it does
+Plays the videos and audio on your phone, and keeps the sound going with the screen locked. Shows up to 8K when the video has it and your phone can handle it. HDR and 120 Hz are in beta: you can test them in Credits.
+What it doesn't do
+The YouTube tab only opens its official website: it stops when you lock the screen, doesn't remove ads, doesn't download videos, and YouTube decides the quality.
+Your data
+The app doesn't ask for an account, has no ads of its own and keeps your list on your phone. YouTube sees what you do in the YouTube tab, as it would in a browser.
+It doesn't need Google services. If the sound stops when you lock the screen, set Rubí to manual management and allow it to run in the background.
+Open battery settings
+It's free. If you like it, you can donate with PayPal. It's voluntary and unlocks nothing.
+Start
+Change icon and name
+Name
+Photo size
+Your photo
+Choose a photo from the gallery
+Tap + to use your own photo. It stays saved here so you can choose it again.
+Icon and name
+Cancel
+Use
+Add videos or audio from your phone.
+Press and hold to remove.
+Remove from the list? The file won't be deleted from your phone.
+Remove
+Open in YouTube
+Tablet mode is on. To go back to normal you have to clear the app's data: Open settings, Storage, Clear data. This also deletes your file list, icon and name.
+Open settings
+Open Settings, Apps, Rubí
+Normal
+Tablet mode, with 4K and 8K
+Not recommended on phones
+Tablet mode is designed for large screens. On a phone it may look bad: very small text and buttons that are hard to tap.\n\nThis is permanent. The only way back is to clear the app's cache and data, which also deletes your file list, icon and name.\n\nTurn it on?
+Choose 4K or 8K in the video's gear menu, under Quality
+First open the video you want to watch
+Link copied: paste it into the search box of the YouTube app
+Back
+Stop and close
+Position
+Previous
+Back 10 seconds
+Pause
+Forward 30 seconds
+Next
+Full screen
+Exit full screen
+In Settings, Display & brightness, Screen refresh rate, choose High.
+Power saving is on, which limits the screen. Turn it off.
+Your phone only offers {0} Hz to this app.
+Your phone is limiting it to {0} Hz.
+Force {0} Hz
+Simulated HDR
+Maximum brightness with HDR
+HDR output method
+Automatic
+Direct, as it is in the video
+Converted to HDR10
+Picture quality
+Test screen
+Screen test
+Measuring the real refresh rate…
+Open display settings
+Open Settings, Display & brightness
+Set your phone's brightness to half. Tick the strips where the right square is clearly brighter than the left one. If both look the same, don't tick it.
+Strip 3 doesn't work on this phone
+1. HDR10, used in films
+2. HLG, what your phone records
+3. HLG converted by the app
+Save
+Saved: none is brighter
+Saved: the app will use the one that looks best
+Copy technical report
+Report copied
+Real refresh rate, measured right now. The screen is at its maximum.
+No video is open.
+Video
+Format
+Color
+normal, shown as simulated HDR
+normal, no HDR
+{0}, converted to HDR10 for your screen
+{0}, straight to your screen
+{0}. Your screen doesn't support it: shown in normal color
+Screen
+{0} Hz measured, {1} maximum
+{0} Hz, {1} maximum
+Smoothness
+{0} frames per second
+Dropped frames
+{0} of {1}
+Tap to see the controls; spread two fingers to zoom
+Whole video
+Edge to edge
+Speed
+No timer
+10 minutes
+20 minutes
+30 minutes
+45 minutes
+1 hour
+1 h 30 min
+When this one ends
+Turn off in…
+Loading…
+Live
+You can lock the screen: it will keep playing
+Off in {0}
+Timer
+Light ruby
+Night ruby
+Wave
+Audio
+File
+Can't play it (unsupported format or file moved)
+Can't open this content
+Playback
+Your phone can't handle this video ({0}, {1})
+Your phone plays 8K at {0} fps and 4K at {1} fps.
+Your phone plays 4K at {0} fps, but not 8K.
+Your phone doesn't report 4K or 8K support.
+{0} Hz screen, no HDR.
+{0} Hz screen with {1}.
+Choose your photo
+There's no app to choose photos
+Can't open that image
+Couldn't save
+Done
+Couldn't add it
+Check your home screen
+Your icon now has the new image and name.\n\nIf it doesn't change, remove it from the home screen and add it again from here.
+If your phone asks, accept adding the icon.\n\nDon't see it? On some phones, such as Huawei, you first have to allow the app to create shortcuts: App settings, Permissions. Then set the icon again.
+The change already shows inside the app. To have it on the home screen, on some phones, such as Huawei, you first have to allow the app to create shortcuts: App settings, Permissions. Then set the icon again.
+Done
+There's no file picker

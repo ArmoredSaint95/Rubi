@@ -1,0 +1,39 @@
+name: Compilar APK
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar traducciones
+        run: python3 comprobar_idiomas.py
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends aapt apksigner zipalign dalvik-exchange libandroid-23-java android-sdk-platform-23 zip
+      - name: Compilar y firmar
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KSPASS: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/clave.jks"
+            export KEYSTORE="$RUNNER_TEMP/clave.jks"
+          fi
+          ./build.sh Rubi.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rubi-apk
+          path: Rubi.apk
+      - name: Publicar versión
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" Rubi.apk --title "Rubí ${GITHUB_REF_NAME#v}" --notes-file CHANGELOG.md

@@ -1,0 +1,14 @@
+# Claves de firma: NUNCA deben subirse
+*.jks
+*.keystore
+firma.txt
+keystore.properties
+
+*.apk
+*.idsig
+build/
+.gradle/
+local.properties
+.idea/
+*.iml
+.DS_Store

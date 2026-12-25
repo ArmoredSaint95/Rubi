@@ -1,0 +1,168 @@
+Ese enlace no es de YouTube
+Archivos
+Añadir
+Créditos
+Idea y dirección
+Apoya el proyecto
+Es gratis. Si te gusta, puedes donar lo que quieras por PayPal.
+Sígueme en Instagram
+Toca la célula y se divide en mis dos cuentas.
+Versiones y mejoras
+Escríbeme tus ideas o los fallos que encuentres.
+Gracias por tu apoyo. ¡Eres increíble!
+Qué hace esta app
+Idioma
+Calidad de YouTube
+Probar 120 Hz y HDR (beta)
+Quitar la barra de abajo
+App independiente, sin relación con YouTube, Google ni Huawei.
+Invítame a un café
+Correo copiado
+No hay navegador. Entra en paypal.me/armadurasanta
+Antes de quitar la barra
+¿Quieres donar para apoyar la app? Es voluntario: puedes quitar la barra igualmente.
+Seguir sin donar
+Donar
+¿Quitar la barra para siempre?
+Es definitivo. La app se quedará solo con YouTube y no podrás volver a Archivos ni a Créditos. Podrás seguir abriendo vídeos desde tu gestor de archivos con «Abrir con».\n\nLa única forma de recuperarla es borrar los datos de la app o reinstalarla.
+No
+Sí
+¿Has hecho una donación?
+Esta vez no
+¡Muchísimas gracias!
+Tu apoyo ayuda a que la app siga creciendo.
+Cerrar
+Reproducir
+Versión optimizada para Huawei
+Qué hace
+Reproduce los vídeos y audios de tu móvil, y siguen sonando con la pantalla bloqueada. Saca hasta 8K cuando el vídeo lo trae y tu móvil puede. HDR y 120 Hz están en beta: puedes probarlos en Créditos.
+Qué no hace
+La pestaña YouTube solo abre su web oficial: se para al bloquear la pantalla, no quita anuncios, no descarga vídeos y su calidad la decide YouTube.
+Tus datos
+La app no te pide cuenta, no lleva anuncios propios y guarda tu lista en el móvil. Lo que hagas en la pestaña YouTube lo ve YouTube, como en el navegador.
+No necesita los servicios de Google. Si el sonido se corta al bloquear, pon Rubí en gestión manual y permite que se ejecute en segundo plano.
+Abrir ajustes de batería
+Es gratis. Si te gusta, puedes donar por PayPal. Es voluntario y no desbloquea nada.
+Empezar
+Cambiar icono y nombre
+Nombre
+Tamaño de la foto
+Tu foto
+Elegir una foto de la galería
+Toca + para usar una foto tuya. Se queda guardada aquí para volver a elegirla.
+Icono y nombre
+Cancelar
+Usar
+Añade vídeos o audios de tu móvil.
+Mantén pulsado para quitar.
+¿Quitar de la lista? El archivo no se borra del móvil.
+Quitar
+Abrir en YouTube
+El modo tableta está activado. Para volver al normal hay que borrar los datos de la app: Abrir ajustes, Almacenamiento, Borrar datos. También se borran tu lista de archivos, el icono y el nombre.
+Abrir ajustes
+Abre Ajustes, Aplicaciones, Rubí
+Normal
+Modo tableta, con 4K y 8K
+No recomendado en móviles
+El modo tableta está pensado para pantallas grandes. En un móvil puede verse mal: letra muy pequeña y botones difíciles de tocar.\n\nEs definitivo. La única forma de volver atrás es borrar la caché y los datos de la app, y con ellos tu lista de archivos, el icono y el nombre.\n\n¿Activarlo?
+Elige 4K u 8K en la rueda del vídeo, en Calidad
+Abre antes el vídeo que quieras ver
+Enlace copiado: pégalo en el buscador de la app de YouTube
+Volver
+Parar y cerrar
+Posición
+Anterior
+Retroceder 10 segundos
+Pausa
+Avanzar 30 segundos
+Siguiente
+Pantalla completa
+Salir de pantalla completa
+En Ajustes, Pantalla y brillo, Frecuencia de actualización de pantalla, elige Alta.
+Tienes activado el ahorro de energía, que limita la pantalla. Quítalo.
+Tu móvil solo ofrece {0} Hz a esta app.
+Tu móvil la está limitando a {0} Hz.
+Forzar {0} Hz
+HDR simulado
+Brillo al máximo con HDR
+Forma de sacar el HDR
+Automática
+Directa, como viene en el vídeo
+Convertida a HDR10
+Calidad de imagen
+Probar pantalla
+Prueba de pantalla
+Midiendo los hercios reales…
+Abrir ajustes de pantalla
+Abre Ajustes, Pantalla y brillo
+Pon el brillo del móvil a la mitad. Marca las tiras en las que el cuadro de la derecha brille claramente más que el de la izquierda. Si los dos se ven iguales, no la marques.
+La tira 3 no funciona en este móvil
+1. HDR10, el de las películas
+2. HLG, el que graba tu móvil
+3. HLG convertido por la app
+Guardar
+Guardado: ninguna brilla más
+Guardado: la app usará la que mejor se ve
+Copiar informe técnico
+Informe copiado
+Hercios reales, medidos ahora mismo. La pantalla va al máximo.
+No hay ningún vídeo abierto.
+Vídeo
+Formato
+Color
+normal, sacado como HDR simulado
+normal, sin HDR
+{0}, convertido a HDR10 para tu pantalla
+{0}, directo a tu pantalla
+{0}. Tu pantalla no lo admite: se ve con color normal
+Pantalla
+{0} Hz medidos, {1} como máximo
+{0} Hz, {1} como máximo
+Fluidez
+{0} imágenes por segundo
+Imágenes perdidas
+{0} de {1}
+Toca para ver los controles; separa dos dedos para ampliar
+Vídeo entero
+Hasta las esquinas
+Velocidad
+Sin temporizador
+10 minutos
+20 minutos
+30 minutos
+45 minutos
+1 hora
+1 h 30 min
+Al acabar este
+Apagar en…
+Cargando…
+En directo
+Puedes bloquear la pantalla: seguirá sonando
+Se apaga en {0}
+Temporizador
+Rubí claro
+Rubí noche
+Onda
+Audio
+Archivo
+No se puede reproducir (formato no compatible o archivo movido)
+No se puede abrir este contenido
+Reproducción
+Tu móvil no puede con este vídeo ({0}, {1})
+Tu móvil reproduce 8K a {0} fps y 4K a {1} fps.
+Tu móvil reproduce 4K a {0} fps, pero no 8K.
+Tu móvil no indica soporte de 4K ni 8K.
+Pantalla de {0} Hz, sin HDR.
+Pantalla de {0} Hz con {1}.
+Elige tu foto
+No hay ninguna app para elegir fotos
+No se puede abrir esa imagen
+No se ha podido guardar
+Hecho
+No se ha podido añadir
+Mira tu pantalla de inicio
+Tu icono ya tiene la imagen y el nombre nuevos.\n\nSi no cambia, quítalo de la pantalla de inicio y vuelve a ponerlo desde aquí.
+Si el móvil te lo pregunta, acepta añadir el icono.\n\n¿No aparece? En algunos móviles, como los Huawei, hay que activar antes el permiso para crear accesos directos: Ajustes de la app, Permisos. Después, vuelve a poner el icono.
+El cambio ya se ve dentro de la app. Para tenerlo en la pantalla de inicio, en algunos móviles, como los Huawei, hay que activar antes el permiso para crear accesos directos: Ajustes de la app, Permisos. Después, vuelve a poner el icono.
+Listo
+No hay ningún selector de archivos
